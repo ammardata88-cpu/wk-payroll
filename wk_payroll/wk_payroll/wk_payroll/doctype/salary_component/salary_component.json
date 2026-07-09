@@ -1,0 +1,184 @@
+{
+ "actions": [],
+ "autoname": "field:component_name",
+ "creation": "2026-01-01 00:00:00.000000",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "component_name",
+  "component_name_ar",
+  "component_type",
+  "status",
+  "column_break_1",
+  "company",
+  "priority",
+  "default_value",
+  "flags_section",
+  "is_taxable",
+  "include_in_gosi",
+  "column_break_2",
+  "include_in_eos",
+  "formula_section",
+  "formula",
+  "formula_help"
+ ],
+ "fields": [
+  {
+   "fieldname": "component_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Name",
+   "reqd": 1,
+   "unique": 1
+  },
+  {
+   "fieldname": "component_name_ar",
+   "fieldtype": "Data",
+   "label": "Arabic Name",
+   "translatable": 1
+  },
+  {
+   "default": "Allowance",
+   "fieldname": "component_type",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Type",
+   "options": "Allowance\nDeduction",
+   "reqd": 1
+  },
+  {
+   "default": "Active",
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Status",
+   "options": "Active\nInactive",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "description": "Leave blank to make this component available to every company.",
+   "fieldname": "company",
+   "fieldtype": "Link",
+   "in_standard_filter": 1,
+   "label": "Company",
+   "options": "Company"
+  },
+  {
+   "default": "1",
+   "description": "Lower number = calculated and applied first. Used to resolve dependencies between formula-based components.",
+   "fieldname": "priority",
+   "fieldtype": "Int",
+   "label": "Priority",
+   "non_negative": 1
+  },
+  {
+   "fieldname": "default_value",
+   "fieldtype": "Currency",
+   "label": "Default Value",
+   "options": "currency"
+  },
+  {
+   "fieldname": "flags_section",
+   "fieldtype": "Section Break",
+   "label": "Flags"
+  },
+  {
+   "default": "0",
+   "fieldname": "is_taxable",
+   "fieldtype": "Check",
+   "label": "Taxable"
+  },
+  {
+   "default": "1",
+   "fieldname": "include_in_gosi",
+   "fieldtype": "Check",
+   "label": "Included in GOSI"
+  },
+  {
+   "fieldname": "column_break_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "1",
+   "fieldname": "include_in_eos",
+   "fieldtype": "Check",
+   "label": "Included in EOS (End of Service)"
+  },
+  {
+   "fieldname": "formula_section",
+   "fieldtype": "Section Break",
+   "label": "Formula (optional)"
+  },
+  {
+   "description": "Optional Python expression evaluated in a restricted sandbox, e.g. base * 0.25. Available variables: base, gross, employee, days_in_month. Leave blank to always use Default Value.",
+   "fieldname": "formula",
+   "fieldtype": "Code",
+   "label": "Formula",
+   "options": "Python"
+  },
+  {
+   "fieldname": "formula_help",
+   "fieldtype": "HTML",
+   "options": "<div class='text-muted small'>Formula is evaluated with frappe.utils.safe_exec - no imports, no file/network access. Available variables: <code>base</code>, <code>gross</code>, <code>employee</code>, <code>days_in_month</code>.</div>"
+  }
+ ],
+ "links": [],
+ "modified": "2026-01-01 00:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "WK Payroll",
+ "name": "Salary Component",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Payroll Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Payroll Officer",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "read": 1,
+   "report": 1,
+   "role": "HR Officer"
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}

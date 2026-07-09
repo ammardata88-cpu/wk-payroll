@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "wk_payroll"
+authors = [
+	{ name = "WK Payroll", email = "support@example.com" }
+]
+description = "Modern, wizard-based Payroll Management System for ERPNext v15"
+requires-python = ">=3.10"
+readme = "README.md"
+dynamic = ["version"]
+dependencies = []
+
+[tool.bench.dev-dependencies]
+# add development dependencies here
+
+[tool.black]
+line-length = 110
+target-version = ["py310"]
+
+[tool.isort]
+line_length = 110
+multi_line_output = 3
+include_trailing_comma = true

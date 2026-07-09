@@ -1,0 +1,198 @@
+{
+ "actions": [],
+ "creation": "2026-01-01 00:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "general_tab",
+  "payroll_days_default",
+  "round_method",
+  "currency",
+  "column_break_1",
+  "attendance_source",
+  "payroll_lock_date",
+  "default_cost_center",
+  "priorities_tab",
+  "loan_priority",
+  "deduction_priority",
+  "accounting_tab",
+  "accounting_method",
+  "auto_journal_entry",
+  "column_break_2",
+  "auto_submit",
+  "allow_manual_adjustment",
+  "payroll_accounts_section",
+  "payroll_accounts",
+  "bank_accounts_section",
+  "bank_accounts"
+ ],
+ "fields": [
+  {
+   "fieldname": "general_tab",
+   "fieldtype": "Tab Break",
+   "label": "General"
+  },
+  {
+   "default": "30",
+   "description": "Fixed number of days used for all salary calculations, regardless of the actual number of calendar days in the payroll month. Do not change unless you understand the payroll impact - see Payroll Philosophy in the documentation.",
+   "fieldname": "payroll_days_default",
+   "fieldtype": "Int",
+   "label": "Payroll Days (Default)",
+   "non_negative": 1,
+   "reqd": 1
+  },
+  {
+   "default": "Round Off",
+   "fieldname": "round_method",
+   "fieldtype": "Select",
+   "label": "Round Method",
+   "options": "Round Off\nRound Down\nRound Up\nNo Rounding",
+   "reqd": 1
+  },
+  {
+   "fieldname": "currency",
+   "fieldtype": "Link",
+   "label": "Default Currency",
+   "options": "Currency"
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "Attendance",
+   "fieldname": "attendance_source",
+   "fieldtype": "Select",
+   "label": "Attendance Source",
+   "options": "Attendance\nEmployee Checkin\nBoth (Checkin overrides Attendance)",
+   "reqd": 1
+  },
+  {
+   "fieldname": "payroll_lock_date",
+   "fieldtype": "Date",
+   "label": "Payroll Lock Date",
+   "description": "No payroll for a month on or before this date can be recalculated or reopened."
+  },
+  {
+   "fieldname": "default_cost_center",
+   "fieldtype": "Link",
+   "label": "Default Cost Center",
+   "options": "Cost Center"
+  },
+  {
+   "fieldname": "priorities_tab",
+   "fieldtype": "Tab Break",
+   "label": "Deduction Priority"
+  },
+  {
+   "default": "1",
+   "description": "Order in which Employee Loans are deducted relative to Employee Deductions when net salary is insufficient to cover both in full.",
+   "fieldname": "loan_priority",
+   "fieldtype": "Int",
+   "label": "Loan Priority"
+  },
+  {
+   "default": "2",
+   "fieldname": "deduction_priority",
+   "fieldtype": "Int",
+   "label": "Deduction Priority"
+  },
+  {
+   "fieldname": "accounting_tab",
+   "fieldtype": "Tab Break",
+   "label": "Accounting"
+  },
+  {
+   "default": "Accrual",
+   "fieldname": "accounting_method",
+   "fieldtype": "Select",
+   "label": "Accounting Method",
+   "options": "Accrual\nCash",
+   "reqd": 1
+  },
+  {
+   "default": "1",
+   "fieldname": "auto_journal_entry",
+   "fieldtype": "Check",
+   "label": "Auto Create Journal Entry"
+  },
+  {
+   "fieldname": "column_break_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "description": "If checked, the Journal Entry created from the Payroll Wizard is automatically submitted. Otherwise it is left as a draft for Finance Manager review.",
+   "fieldname": "auto_submit",
+   "fieldtype": "Check",
+   "label": "Auto Submit Journal Entry"
+  },
+  {
+   "default": "1",
+   "fieldname": "allow_manual_adjustment",
+   "fieldtype": "Check",
+   "label": "Allow Manual Adjustment"
+  },
+  {
+   "fieldname": "payroll_accounts_section",
+   "fieldtype": "Section Break",
+   "label": "Payroll Accounts (per Company)"
+  },
+  {
+   "fieldname": "payroll_accounts",
+   "fieldtype": "Table",
+   "label": "Payroll Accounts",
+   "options": "WK Payroll Account"
+  },
+  {
+   "fieldname": "bank_accounts_section",
+   "fieldtype": "Section Break",
+   "label": "Bank Accounts"
+  },
+  {
+   "fieldname": "bank_accounts",
+   "fieldtype": "Table",
+   "label": "Bank Accounts",
+   "options": "WK Payroll Bank Account"
+  }
+ ],
+ "issingle": 1,
+ "links": [],
+ "modified": "2026-01-01 00:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "WK Payroll",
+ "name": "Payroll Settings",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "Payroll Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "read": 1,
+   "role": "Payroll Officer"
+  },
+  {
+   "read": 1,
+   "role": "HR Manager"
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}

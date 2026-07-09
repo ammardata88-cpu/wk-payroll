@@ -1,0 +1,90 @@
+{
+ "actions": [],
+ "creation": "2026-01-01 00:00:00.000000",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "company",
+  "salary_expense_account",
+  "housing_expense_account",
+  "transportation_expense_account",
+  "employee_payable_account",
+  "gosi_payable_account",
+  "loan_receivable_account",
+  "default_bank_account",
+  "default_cash_account"
+ ],
+ "fields": [
+  {
+   "fieldname": "company",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Company",
+   "options": "Company",
+   "reqd": 1
+  },
+  {
+   "fieldname": "salary_expense_account",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Salary Expense Account",
+   "options": "Account"
+  },
+  {
+   "fieldname": "housing_expense_account",
+   "fieldtype": "Link",
+   "label": "Housing Expense Account",
+   "options": "Account"
+  },
+  {
+   "fieldname": "transportation_expense_account",
+   "fieldtype": "Link",
+   "label": "Transportation Expense Account",
+   "options": "Account"
+  },
+  {
+   "fieldname": "employee_payable_account",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Employee Payable Account",
+   "options": "Account",
+   "reqd": 1
+  },
+  {
+   "fieldname": "gosi_payable_account",
+   "fieldtype": "Link",
+   "label": "GOSI Payable Account",
+   "options": "Account"
+  },
+  {
+   "fieldname": "loan_receivable_account",
+   "fieldtype": "Link",
+   "label": "Loan Receivable Account",
+   "options": "Account"
+  },
+  {
+   "fieldname": "default_bank_account",
+   "fieldtype": "Link",
+   "label": "Default Bank Account",
+   "options": "Account"
+  },
+  {
+   "fieldname": "default_cash_account",
+   "fieldtype": "Link",
+   "label": "Default Cash Account",
+   "options": "Account"
+  }
+ ],
+ "istable": 1,
+ "links": [],
+ "modified": "2026-01-01 00:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "WK Payroll",
+ "name": "WK Payroll Account",
+ "owner": "Administrator",
+ "permissions": [],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

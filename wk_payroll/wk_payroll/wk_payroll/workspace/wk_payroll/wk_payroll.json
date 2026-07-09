@@ -1,0 +1,50 @@
+{
+ "charts": [],
+ "content": "[{\"id\":\"header\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\">WK Payroll</span>\",\"col\":12}},{\"id\":\"desc\",\"type\":\"paragraph\",\"data\":{\"text\":\"Wizard-based payroll for ERPNext v15. Phase 1 modules are live below; remaining modules (Salary Templates, Employee Salary Card, Loans, Deductions, Attendance Processor, Payroll Wizard, GOSI, Reports) ship in subsequent phases.\",\"col\":12}},{\"id\":\"cards\",\"type\":\"card\",\"data\":{\"card_name\":\"Setup\",\"col\":4}}]",
+ "creation": "2026-01-01 00:00:00.000000",
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "hide_custom": 0,
+ "icon": "money",
+ "idx": 0,
+ "is_hidden": 0,
+ "label": "WK Payroll",
+ "links": [
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Setup",
+   "link_count": 2,
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Payroll Settings",
+   "link_to": "Payroll Settings",
+   "link_type": "DocType",
+   "onboard": 1,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Salary Component",
+   "link_to": "Salary Component",
+   "link_type": "DocType",
+   "onboard": 1,
+   "type": "Link"
+  }
+ ],
+ "modified": "2026-01-01 00:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "WK Payroll",
+ "name": "WK Payroll",
+ "owner": "Administrator",
+ "parent_page": "",
+ "public": 1,
+ "sequence_id": 1,
+ "shortcuts": [],
+ "title": "WK Payroll"
+}

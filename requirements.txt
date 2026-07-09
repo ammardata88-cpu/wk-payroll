@@ -1,0 +1,2 @@
+# WK Payroll depends only on frappe/erpnext already present in the bench.
+# No third-party PyPI dependencies are required for core functionality.
